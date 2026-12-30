@@ -1,0 +1,72 @@
+/* Borderless Priority Tours – shared design tokens (public site + admin panel) */
+@import "@fontsource-variable/fraunces/index.css";
+@import "@fontsource-variable/fraunces/wght-italic.css";
+@import "@fontsource-variable/manrope/index.css";
+
+@theme {
+    --font-display: "Fraunces Variable", "Playfair Display", Georgia, serif;
+    --font-sans: "Manrope Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+    /* Luxury Obsidian / Jet Black scale */
+    --color-navy-50: #f8f6f1;
+    --color-navy-100: #ece7db;
+    --color-navy-200: #d6cebc;
+    --color-navy-300: #aba290;
+    --color-navy-400: #7a7365;
+    --color-navy-500: #555046;
+    --color-navy-600: #3a362e;
+    --color-navy-700: #25221c;
+    --color-navy-800: #171511;
+    --color-navy-900: #0d0c09;
+    --color-navy-950: #050504;
+
+    /* Rich Antique / Deep Gold scale (mapped to royal utility classes) */
+    --color-royal-50: #fcf9ef;
+    --color-royal-100: #f7eed1;
+    --color-royal-200: #edd999;
+    --color-royal-300: #e0be5a;
+    --color-royal-400: #cfa336;
+    --color-royal-500: #b88a1e;
+    --color-royal-600: #997014;
+    --color-royal-700: #7a560d;
+    --color-royal-800: #5c3f0a;
+    --color-royal-900: #3d2906;
+
+    /* Bright Metallic Gold scale (primary CTA & accents, mapped to sunset utility classes) */
+    --color-sunset-50: #fdf9ec;
+    --color-sunset-100: #faefcb;
+    --color-sunset-200: #f5df94;
+    --color-sunset-300: #efc85a;
+    --color-sunset-400: #e5b334;
+    --color-sunset-500: #d4a020;
+    --color-sunset-600: #b58414;
+    --color-sunset-700: #8f650f;
+    --color-sunset-800: #6d4c0c;
+    --color-sunset-900: #4d3508;
+
+    /* Warm Champagne Gold scale (secondary accents, mapped to turquoise utility classes) */
+    --color-turquoise-50: #fdfbf4;
+    --color-turquoise-100: #f9f3e0;
+    --color-turquoise-200: #f1e3b8;
+    --color-turquoise-300: #e7cf86;
+    --color-turquoise-400: #dab655;
+    --color-turquoise-500: #c79d33;
+    --color-turquoise-600: #a57f22;
+    --color-turquoise-700: #846318;
+    --color-turquoise-800: #654b12;
+    --color-turquoise-900: #47340c;
+
+    /* Signature Logo Gold accents */
+    --color-gold-50: #fdfaf0;
+    --color-gold-100: #f8f0d0;
+    --color-gold-200: #f0dc98;
+    --color-gold-300: #e5c35e;
+    --color-gold-400: #d4a532;
+    --color-gold-500: #bd8d1e;
+    --color-gold-600: #996f13;
+
+    --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+    --shadow-glow: 0 20px 60px -20px rgb(212 160 32 / 0.45);
+    --shadow-card: 0 18px 50px -24px rgb(5 5 4 / 0.45);
+}
+
