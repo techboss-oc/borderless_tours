@@ -1,0 +1,94 @@
+{
+  "_lucide-CLUDhvZt.js": {
+    "file": "assets/lucide-CLUDhvZt.js",
+    "name": "lucide"
+  },
+  "node_modules/@fontsource-variable/fraunces/files/fraunces-extra-wght-italic.woff2": {
+    "file": "assets/fraunces-extra-wght-italic-BMmbSWVZ.woff2",
+    "src": "node_modules/@fontsource-variable/fraunces/files/fraunces-extra-wght-italic.woff2"
+  },
+  "node_modules/@fontsource-variable/fraunces/files/fraunces-extra-wght-normal.woff2": {
+    "file": "assets/fraunces-extra-wght-normal-b3Dfvido.woff2",
+    "src": "node_modules/@fontsource-variable/fraunces/files/fraunces-extra-wght-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/fraunces/files/fraunces-latin-ext-wght-italic.woff2": {
+    "file": "assets/fraunces-latin-ext-wght-italic-D5k_M-mx.woff2",
+    "src": "node_modules/@fontsource-variable/fraunces/files/fraunces-latin-ext-wght-italic.woff2"
+  },
+  "node_modules/@fontsource-variable/fraunces/files/fraunces-latin-ext-wght-normal.woff2": {
+    "file": "assets/fraunces-latin-ext-wght-normal-Dsj5qaSl.woff2",
+    "src": "node_modules/@fontsource-variable/fraunces/files/fraunces-latin-ext-wght-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/fraunces/files/fraunces-latin-wght-italic.woff2": {
+    "file": "assets/fraunces-latin-wght-italic-BkZYmN8T.woff2",
+    "src": "node_modules/@fontsource-variable/fraunces/files/fraunces-latin-wght-italic.woff2"
+  },
+  "node_modules/@fontsource-variable/fraunces/files/fraunces-latin-wght-normal.woff2": {
+    "file": "assets/fraunces-latin-wght-normal-_tLM7D5v.woff2",
+    "src": "node_modules/@fontsource-variable/fraunces/files/fraunces-latin-wght-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/fraunces/files/fraunces-vietnamese-wght-italic.woff2": {
+    "file": "assets/fraunces-vietnamese-wght-italic-DnV_dB_x.woff2",
+    "src": "node_modules/@fontsource-variable/fraunces/files/fraunces-vietnamese-wght-italic.woff2"
+  },
+  "node_modules/@fontsource-variable/fraunces/files/fraunces-vietnamese-wght-normal.woff2": {
+    "file": "assets/fraunces-vietnamese-wght-normal-_buQ-6fD.woff2",
+    "src": "node_modules/@fontsource-variable/fraunces/files/fraunces-vietnamese-wght-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/manrope/files/manrope-cyrillic-ext-wght-normal.woff2": {
+    "file": "assets/manrope-cyrillic-ext-wght-normal-5wSNVURq.woff2",
+    "src": "node_modules/@fontsource-variable/manrope/files/manrope-cyrillic-ext-wght-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/manrope/files/manrope-cyrillic-wght-normal.woff2": {
+    "file": "assets/manrope-cyrillic-wght-normal-CxyjsQmI.woff2",
+    "src": "node_modules/@fontsource-variable/manrope/files/manrope-cyrillic-wght-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/manrope/files/manrope-extra-wght-normal.woff2": {
+    "file": "assets/manrope-extra-wght-normal-3zZWPSWo.woff2",
+    "src": "node_modules/@fontsource-variable/manrope/files/manrope-extra-wght-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/manrope/files/manrope-greek-wght-normal.woff2": {
+    "file": "assets/manrope-greek-wght-normal-v5EedjdI.woff2",
+    "src": "node_modules/@fontsource-variable/manrope/files/manrope-greek-wght-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/manrope/files/manrope-latin-ext-wght-normal.woff2": {
+    "file": "assets/manrope-latin-ext-wght-normal-pZew50i2.woff2",
+    "src": "node_modules/@fontsource-variable/manrope/files/manrope-latin-ext-wght-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2": {
+    "file": "assets/manrope-latin-wght-normal-DJf-PKTH.woff2",
+    "src": "node_modules/@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/manrope/files/manrope-vietnamese-wght-normal.woff2": {
+    "file": "assets/manrope-vietnamese-wght-normal-DbIfQeFN.woff2",
+    "src": "node_modules/@fontsource-variable/manrope/files/manrope-vietnamese-wght-normal.woff2"
+  },
+  "resources/css/admin.css": {
+    "file": "assets/admin-lqHVJPrp.css",
+    "src": "resources/css/admin.css",
+    "isEntry": true
+  },
+  "resources/css/app.css": {
+    "file": "assets/app-BSyE6sA6.css",
+    "src": "resources/css/app.css",
+    "isEntry": true
+  },
+  "resources/js/admin.js": {
+    "file": "assets/admin-pri2pUbe.js",
+    "name": "admin",
+    "src": "resources/js/admin.js",
+    "isEntry": true,
+    "imports": [
+      "_lucide-CLUDhvZt.js"
+    ]
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-B74wFDU4.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true,
+    "imports": [
+      "_lucide-CLUDhvZt.js"
+    ]
+  }
+}
